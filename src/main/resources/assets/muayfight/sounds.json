@@ -1,0 +1,6 @@
+{
+  "punch": {
+    "subtitle": "subtitles.muayfight.punch",
+    "sounds": ["muayfight:punch1", "muayfight:punch2", "muayfight:punch3"]
+  }
+}
